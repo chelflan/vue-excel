@@ -1,6 +1,9 @@
+
+
 # test-component
 
 > A Vue.js project
+> This project requires Node.js >= 6.0.0 and npm >= 3.0.0.
 
 ## Build Setup
 
